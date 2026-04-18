@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ODIN</title>
+</head>
+<body>
+    <section>
+        <div class="form-img">
+            <div class="water-mark">
+              <img src="../image/odin-lined.png" alt="">
+              <p>ODIN</p>
+            </div>
+        </div>
+        <div class="main-form-container">
+            <div class="form-text">
+               <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started.</p>
+               <br>
+               <p>You know you want to.</p>
+            </div>
+            <div class="form-container">
+                <h4>Let's do this!</h4>
+                <form action="">
+                    <div class="Fname-Email-Pword">
+                      <div class="firstname form-group">
+                        <label for="">FIRST NAME</label>
+                        <input type="text" name="first-name" id="first-name" required>
+                      </div>
+                      <div class="email form-group">
+                        <label for="">EMAIL</label>
+                        <input type="email" name="email" id="email" required>
+                      </div>
+                      <div class="password form-group">
+                        <label for="">PASSWORD</label>
+                        <input 
+                          type="password" 
+                          required
+                          pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@£#$%&*]).{8,}$"
+                          name="password" id="password" required>
+                      </div>
+                    </div>
+                    <div class="Lname-Pno-CoPword">
+                       <div class="lastname form-group">
+                         <label for="">LAST NAME</label>
+                         <input type="text" name="last-name" id="last-name" required>
+                       </div>
+                       <div class="phone-number form-group">
+                         <label for="">PHONE NUMBER</label>
+                         <input type="tel" name="phone" id="phone" required>
+                       </div>
+                       <div class="confirm-password form-group">
+                         <label for="">CONFIRM PASSWORD</label>
+                         <input type="password" name="confirm-password" id="confirm-password" required>
+                       </div>
+                    </div>
+                </form>
+            </div>
+            <div class="btn-container">
+               <a href="">
+                   <div form="signup-form" type="submit">Create Account</div>
+               </a>
+               <p>Already have an account?<a href="">Log in</a></p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
